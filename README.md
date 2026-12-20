@@ -1,5 +1,7 @@
 ## Hi, I'm Ido Cohen 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ido--cohen220-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ido-cohen220) [![Email](https://img.shields.io/badge/Email-Idocohen220%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:Idocohen220@gmail.com)
+
 Computer Science student at the College of Law and Business. All coursework is done and only the final seminar is left.
 I build things end to end, from **C/C++ on Linux** to **Python backends**, **machine learning** and **web apps**, and I like understanding how they work under the hood.
 
@@ -13,9 +15,17 @@ Before tech I spent five years in the Israel Police and Border Police, the last 
 | [**cyberbully-api**](https://github.com/idocohenman-del/cyberbully-api) | Backend of my final project: flags bullying messages with a fine-tuned DistilBERT model (91.5% accuracy) and alerts parents in real time. [Live API](https://cyberbully-api-pnmm.onrender.com/docs) | Python · FastAPI · Docker · Firebase |
 | [**Intel-Image-Classification**](https://github.com/idocohenman-del/Intel-Image-Classification) | Linear model vs. two CNNs on six scene classes; the improved CNN reached 79.8% test accuracy | Python · TensorFlow · Keras |
 
+<!-- Coming soon: kvstore (Redis-compatible in-memory database in C++) and a 2D platformer game. Add their rows here once the repos are public. -->
+
 ### Tech
 
-`C` `C++` `Python` `Java` `JavaScript` `Linux` `POSIX threads` `TCP/IP` `FastAPI` `Node.js` `TensorFlow` `Git` `Docker`
+| Area | Tools |
+|---|---|
+| Languages | `C` `C++` `Python` `Java` `JavaScript` |
+| Systems | `Linux` `POSIX threads` `TCP/IP` `CMake` |
+| Backend & web | `FastAPI` `Node.js` `HTML` `CSS` |
+| ML | `TensorFlow` `Keras` `DistilBERT` |
+| Tools | `Git` `Docker` |
 
 ### Contact
 

@@ -14,8 +14,9 @@ Before tech I spent five years in the Israel Police and Border Police, the last 
 | [**rt-systems-lab**](https://github.com/idocohenman-del/rt-systems-lab) | Prioritised real-time threads with deadline measurement, process-to-process IPC, framed TCP/IP telemetry and a DDS-inspired publish-subscribe layer, with 19 unit tests | C++17 · Linux · POSIX threads · CMake |
 | [**cyberbully-api**](https://github.com/idocohenman-del/cyberbully-api) | Backend of my final project: flags bullying messages with a fine-tuned DistilBERT model (91.5% accuracy) and alerts parents in real time. [Live API](https://cyberbully-api-pnmm.onrender.com/docs) | Python · FastAPI · Docker · Firebase |
 | [**Intel-Image-Classification**](https://github.com/idocohenman-del/Intel-Image-Classification) | Linear model vs. two CNNs on six scene classes; the improved CNN reached 79.8% test accuracy | Python · TensorFlow · Keras |
+| [**kvstore**](https://github.com/idocohenman-del/kvstore) | Redis-compatible in-memory database: works with the official redis-cli, epoll event loop, AOF persistence, LRU eviction, pub/sub; ~120k req/s, 1M+ ops/s pipelined, 38 tests | C++17 · Linux · epoll · CMake |
+| [**driftlight**](https://github.com/idocohenman-del/driftlight) | 2D precision platformer with wall jumps, dash, coyote time and 9 levels; a search-based solver proves every level beatable. [Play it](https://idocohenman-del.github.io/driftlight/) | JavaScript · HTML5 Canvas · WebAudio |
 
-<!-- Coming soon: kvstore (Redis-compatible in-memory database in C++) and a 2D platformer game. Add their rows here once the repos are public. -->
 
 ### Tech
 

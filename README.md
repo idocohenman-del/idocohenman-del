@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ido--cohen220-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ido-cohen220) [![Email](https://img.shields.io/badge/Email-Idocohen220%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:Idocohen220@gmail.com)
 
-Computer Science student at the College of Law and Business. All coursework is done and only the final seminar is left.
+Final-year Computer Science student at the College of Law and Business (degree expected June 2027).
 I build things end to end, from **C/C++ on Linux** to **Python backends**, **machine learning** and **web apps**, and I like understanding how they work under the hood.
 
 Before tech I spent five years in the Israel Police and Border Police, the last two as a team commander.
